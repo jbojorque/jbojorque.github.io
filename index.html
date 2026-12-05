@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jester Bojorque · Software Developer &amp; AI Engineer</title>
+    <meta
+      name="description"
+      content="Jester Bojorque, Software Developer and AI Engineer in Cebu, Philippines. Builds with Claude and Codex, deploys on Microsoft Azure."
+    />
+    <meta name="theme-color" content="#070a13" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jester Bojorque · Software Developer &amp; AI Engineer" />
+    <meta
+      property="og:description"
+      content="Software Developer and AI Engineer in Cebu, Philippines. Claude, Codex and Microsoft Azure."
+    />
+    <meta property="og:url" content="https://jbojorque.github.io/cv/" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <script>
+      // Apply saved theme before first paint
+      document.documentElement.classList.add("js");
+      // Safety net: if scripts fail to run, show all content anyway
+      setTimeout(function () {
+        if (!document.documentElement.classList.contains("js-ready"))
+          document.documentElement.classList.remove("js");
+      }, 2500);
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jester Bojorque",
+        "jobTitle": "Software Developer",
+        "knowsAbout": ["Software Development", "AI Engineering", "Claude", "Codex", "Microsoft Azure", "IT Infrastructure"],
+        "address": { "@type": "PostalAddress", "addressLocality": "Cebu", "addressCountry": "PH" },
+        "alumniOf": "STI College Global City",
+        "url": "https://jbojorque.github.io/cv/",
+        "sameAs": [
+          "https://github.com/jbojorque",
+          "https://www.facebook.com/Jesterificc",
+          "https://www.instagram.com/twisted_fateee/"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Jester Bojorque, back to top">
+          <span class="brand-mark" aria-hidden="true">JB</span>
+          <span class="brand-name">jester<span class="accent">.</span>dev</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Main">
+          <ul id="nav-list" class="nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Work</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+            </svg>
+          </button>
+          <button
+            class="icon-btn nav-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="nav-list"
+            aria-label="Open menu"
+          >
+            <span class="bars" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="top">
+        <canvas class="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-aurora" aria-hidden="true"></div>
+
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="pill reveal">
+              <span class="status-dot" aria-hidden="true"></span>
+              Software Developer · Cebu, PH
+            </p>
+            <h1 class="hero-title reveal">
+              <span class="line">Jester</span>
+              <span class="line gradient-text">Bojorque</span>
+            </h1>
+            <p class="hero-role reveal">
+              <span class="mono">&gt;</span>
+              <span class="typed" data-words='["Software Developer","AI Engineer","Web · Desktop · Mobile Apps","Azure Cloud Builder","IT Specialist"]'>Software Developer</span><span class="caret" aria-hidden="true"></span>
+            </p>
+            <p class="lead reveal">
+              I build web, desktop and mobile apps, ship AI-powered tools with
+              Claude and Codex, and run them on Microsoft Azure, backed by years of hands-on IT
+              work from hardware to mobile devices.
+            </p>
+            <div class="hero-actions reveal">
+              <a class="btn btn-primary magnetic" href="#contact">
+                Let's talk
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+              <a class="btn btn-ghost magnetic" href="https://github.com/jbojorque" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive terminal -->
+          <div class="terminal reveal" id="terminal">
+            <div class="terminal-bar">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="terminal-title">jester@cebu: ~</span>
+            </div>
+            <div class="terminal-screen" role="log" aria-live="polite" aria-label="Interactive terminal output"></div>
+            <form class="terminal-input" autocomplete="off">
+              <label for="term-cmd" class="prompt">jester@cebu:~$</label>
+              <input id="term-cmd" type="text" spellcheck="false" autocapitalize="off" aria-label="Type a command, for example help" />
+            </form>
+            <div class="terminal-hints" aria-label="Quick commands">
+              <button type="button" data-cmd="help">help</button>
+              <button type="button" data-cmd="whoami">whoami</button>
+              <button type="button" data-cmd="stack">stack</button>
+              <button type="button" data-cmd="skills">skills</button>
+              <button type="button" data-cmd="contact">contact</button>
+            </div>
+          </div>
+        </div>
+
+        <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+          <span></span>
+        </a>
+      </section>
+
+      <!-- ============ STACK STRIP ============ -->
+      <section class="stack" aria-label="Tools I build with">
+        <div class="container stack-inner">
+          <p class="stack-label">
+            <span class="status-dot" aria-hidden="true"></span>
+            Tools I build with
+          </p>
+          <div class="stack-viewport">
+            <ul class="stack-track"><li class="stack-chip"><span class="stack-icon stack-ai"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z" /></svg></span><span><strong>Claude</strong><small>AI pair engineer</small></span></li><li class="stack-chip"><span class="stack-icon stack-ai"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z" /></svg></span><span><strong>Codex</strong><small>AI coding agent</small></span></li><li class="stack-chip"><span class="stack-icon stack-cloud"><svg viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9 6 6 0 0 1 11.5 1.5A3.8 3.8 0 0 1 17.5 18H7z" /></svg></span><span><strong>Microsoft Azure</strong><small>Cloud platform</small></span></li><li class="stack-chip"><span class="stack-icon stack-code"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5" /></svg></span><span><strong>Web apps</strong><small>Browser-based</small></span></li><li class="stack-chip"><span class="stack-icon stack-code"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg></span><span><strong>Desktop apps</strong><small>Computer-based</small></span></li><li class="stack-chip"><span class="stack-icon stack-code"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2" /><path d="M11 18h2" /></svg></span><span><strong>Mobile apps</strong><small>Phones &amp; tablets</small></span></li><li class="stack-chip"><span class="stack-icon stack-git"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5" /><circle cx="6" cy="18" r="2.5" /><circle cx="18" cy="9" r="2.5" /><path d="M6 8.5v7M18 11.5c0 3-3 3.5-9.5 5" /></svg></span><span><strong>GitHub</strong><small>Version control</small></span></li><li class="stack-chip"><span class="stack-icon stack-data"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3" /><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3" /></svg></span><span><strong>Data migration</strong><small>Moving data safely</small></span></li><li class="stack-chip"><span class="stack-icon stack-hw"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2" /><rect x="9" y="9" width="6" height="6" /><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3" /></svg></span><span><strong>IT infrastructure</strong><small>Hardware &amp; support</small></span></li></ul>
+            <ul class="stack-track" aria-hidden="true"><li class="stack-chip"><span class="stack-icon stack-ai"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z" /></svg></span><span><strong>Claude</strong><small>AI pair engineer</small></span></li><li class="stack-chip"><span class="stack-icon stack-ai"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z" /></svg></span><span><strong>Codex</strong><small>AI coding agent</small></span></li><li class="stack-chip"><span class="stack-icon stack-cloud"><svg viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9 6 6 0 0 1 11.5 1.5A3.8 3.8 0 0 1 17.5 18H7z" /></svg></span><span><strong>Microsoft Azure</strong><small>Cloud platform</small></span></li><li class="stack-chip"><span class="stack-icon stack-code"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5" /></svg></span><span><strong>Web apps</strong><small>Browser-based</small></span></li><li class="stack-chip"><span class="stack-icon stack-code"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg></span><span><strong>Desktop apps</strong><small>Computer-based</small></span></li><li class="stack-chip"><span class="stack-icon stack-code"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2" /><path d="M11 18h2" /></svg></span><span><strong>Mobile apps</strong><small>Phones &amp; tablets</small></span></li><li class="stack-chip"><span class="stack-icon stack-git"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5" /><circle cx="6" cy="18" r="2.5" /><circle cx="18" cy="9" r="2.5" /><path d="M6 8.5v7M18 11.5c0 3-3 3.5-9.5 5" /></svg></span><span><strong>GitHub</strong><small>Version control</small></span></li><li class="stack-chip"><span class="stack-icon stack-data"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3" /><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3" /></svg></span><span><strong>Data migration</strong><small>Moving data safely</small></span></li><li class="stack-chip"><span class="stack-icon stack-hw"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2" /><rect x="9" y="9" width="6" height="6" /><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3" /></svg></span><span><strong>IT infrastructure</strong><small>Hardware &amp; support</small></span></li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section id="about" class="section">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="kicker"><span class="mono">01</span> About</p>
+            <h2>A developer who also knows <span class="gradient-text">how the machines work</span>.</h2>
+          </header>
+
+          <div class="bento">
+            <article class="tile tile-wide spotlight reveal">
+              <p class="big-quote">
+                “From the server room to the cloud to an AI model, if it runs on
+                code, I want to understand it and make it work better.”
+              </p>
+              <p class="muted">
+                Today I work as a Software Developer and AI Engineer, using
+                Claude and Codex to design, build and ship faster, and Microsoft
+                Azure to run it in the cloud. Before that I supported
+                organisations' IT infrastructure on site and remotely, and
+                troubleshot mobile devices as a liaison for a telecommunications
+                company. That range means I understand the whole path, from
+                the hardware up to the AI.
+              </p>
+            </article>
+
+            <article class="tile spotlight reveal">
+              <p class="tile-label">Based in</p>
+              <p class="tile-value">Cebu, PH</p>
+              <div class="globe" aria-hidden="true">
+                <span class="ping"></span>
+              </div>
+            </article>
+
+            <article class="tile spotlight reveal">
+              <p class="tile-label">Degree</p>
+              <p class="tile-value">BS Information Technology</p>
+              <p class="muted small">STI College Global City, Taguig</p>
+            </article>
+
+            <article class="tile spotlight reveal">
+              <p class="tile-label">Currently</p>
+              <p class="tile-value">Software Developer</p>
+              <p class="muted small">&amp; AI Engineer · Claude · Codex · Azure</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SERVICES ============ -->
+      <section id="services" class="section">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="kicker"><span class="mono">02</span> What I do</p>
+            <h2>From code to cloud to <span class="gradient-text">AI</span>.</h2>
+          </header>
+
+          <div class="cards">
+            <article class="card spotlight tilt reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" /></svg>
+              </div>
+              <h3>Software Development</h3>
+              <p>
+                My day job. I build apps for the web, desktop computers and
+                mobile, from specifications and user requirements, plus data
+                migration and new features for existing company applications.
+              </p>
+              <ul class="tags"><li>Web</li><li>Desktop</li><li>Mobile</li><li>Data migration</li></ul>
+            </article>
+
+            <article class="card spotlight tilt reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z" /><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z" /></svg>
+              </div>
+              <h3>AI Engineering</h3>
+              <p>
+                Building with AI, not just using it. I work with Claude and
+                Codex as everyday engineering tools to plan, write, review and
+                ship code faster, and to build AI-powered features.
+              </p>
+              <ul class="tags"><li>Claude</li><li>Codex</li><li>AI agents</li></ul>
+            </article>
+
+            <article class="card spotlight tilt reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9 6 6 0 0 1 11.5 1.5A3.8 3.8 0 0 1 17.5 18H7z" /></svg>
+              </div>
+              <h3>Cloud · Microsoft Azure</h3>
+              <p>
+                Deploying and running applications in the cloud, with a focus on
+                Microsoft Azure: hosting, services and the infrastructure that
+                keeps apps available.
+              </p>
+              <ul class="tags"><li>Azure</li><li>Deployment</li><li>Cloud services</li></ul>
+            </article>
+
+            <article class="card spotlight tilt reveal">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="4" width="13" height="10" rx="2" /><path d="M6 18h7M9.5 14v4" /><rect x="17" y="8" width="5" height="11" rx="1.2" /></svg>
+              </div>
+              <h3>IT, Hardware &amp; Mobile</h3>
+              <p>
+                Where I started. Installing, maintaining and repairing hardware
+                across organisations' IT infrastructure, and troubleshooting
+                mobile devices as a former telco liaison.
+              </p>
+              <ul class="tags"><li>Hardware</li><li>Remote support</li><li>Mobile</li></ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SKILLS ============ -->
+      <section id="skills" class="section">
+        <div class="container skills-grid">
+          <header class="section-head reveal">
+            <p class="kicker"><span class="mono">03</span> Skills</p>
+            <h2>Where I'm <span class="gradient-text">strongest</span>.</h2>
+            <p class="muted">
+              A self-assessment of where I spend most of my time. Always
+              learning, always levelling up.
+            </p>
+            <ul class="tags">
+              <li>Claude</li><li>Codex</li><li>Microsoft Azure</li><li>Web</li><li>Data migration</li><li>Hardware</li>
+            </ul>
+          </header>
+
+          <div class="rings reveal">
+            <figure class="ring" style="--p: 85">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-track" cx="60" cy="60" r="52" />
+                <circle class="ring-fill" cx="60" cy="60" r="52" pathLength="100" />
+              </svg>
+              <figcaption>
+                <span class="ring-num" data-count="85">0</span><span class="ring-pct">%</span>
+                <span class="ring-label">Software development</span>
+              </figcaption>
+            </figure>
+            <figure class="ring" style="--p: 80">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-track" cx="60" cy="60" r="52" />
+                <circle class="ring-fill" cx="60" cy="60" r="52" pathLength="100" />
+              </svg>
+              <figcaption>
+                <span class="ring-num" data-count="80">0</span><span class="ring-pct">%</span>
+                <span class="ring-label">AI engineering</span>
+              </figcaption>
+            </figure>
+            <figure class="ring" style="--p: 70">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-track" cx="60" cy="60" r="52" />
+                <circle class="ring-fill" cx="60" cy="60" r="52" pathLength="100" />
+              </svg>
+              <figcaption>
+                <span class="ring-num" data-count="70">0</span><span class="ring-pct">%</span>
+                <span class="ring-label">Microsoft Azure</span>
+              </figcaption>
+            </figure>
+            <figure class="ring" style="--p: 75">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-track" cx="60" cy="60" r="52" />
+                <circle class="ring-fill" cx="60" cy="60" r="52" pathLength="100" />
+              </svg>
+              <figcaption>
+                <span class="ring-num" data-count="75">0</span><span class="ring-pct">%</span>
+                <span class="ring-label">IT infrastructure</span>
+              </figcaption>
+            </figure>
+            <figure class="ring" style="--p: 65">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-track" cx="60" cy="60" r="52" />
+                <circle class="ring-fill" cx="60" cy="60" r="52" pathLength="100" />
+              </svg>
+              <figcaption>
+                <span class="ring-num" data-count="65">0</span><span class="ring-pct">%</span>
+                <span class="ring-label">Mobile devices</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ JOURNEY ============ -->
+      <section id="journey" class="section">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="kicker"><span class="mono">04</span> Journey</p>
+            <h2>How I got <span class="gradient-text">here</span>.</h2>
+          </header>
+
+          <ol class="timeline">
+            <li class="reveal">
+              <span class="timeline-tag">Education</span>
+              <h3>BS Information Technology</h3>
+              <p class="muted">STI College Global City, Taguig</p>
+            </li>
+            <li class="reveal">
+              <span class="timeline-tag">Telecommunications</span>
+              <h3>Liaison &amp; Mobile Device Support</h3>
+              <p class="muted">Troubleshooting mobile devices for a telecommunications company.</p>
+            </li>
+            <li class="reveal">
+              <span class="timeline-tag">IT Infrastructure</span>
+              <h3>Hardware &amp; Systems Support</h3>
+              <p class="muted">Installing, maintaining and repairing hardware for organisations, on site and remotely.</p>
+            </li>
+            <li class="reveal">
+              <span class="timeline-tag">Cloud</span>
+              <h3>Microsoft Azure</h3>
+              <p class="muted">Building cloud know-how, with a focus on deploying and running apps on Azure.</p>
+            </li>
+            <li class="reveal is-now">
+              <span class="timeline-tag">Now</span>
+              <h3>Software Developer &amp; AI Engineer</h3>
+              <p class="muted">Building software and AI-powered tools with Claude and Codex. <a href="#contact">Say hello →</a></p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="contact-card spotlight reveal">
+            <div class="contact-intro">
+              <p class="kicker"><span class="mono">05</span> Contact</p>
+              <h2>Let's build something that <span class="gradient-text">just works</span>.</h2>
+              <p class="muted">
+                Have a project, an AI idea or a role in mind? Send a message and
+                I'll get back to you.
+              </p>
+
+              <button class="copy-email" type="button" data-email="bojorquejester@gmail.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+                <span class="copy-text">bojorquejester@gmail.com</span>
+                <span class="copy-hint">Click to copy</span>
+              </button>
+
+              <ul class="socials" aria-label="Social profiles">
+                <li>
+                  <a href="https://github.com/jbojorque" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.facebook.com/Jesterificc" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4a22 22 0 0 0-2.5-.1c-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.7v8h3.3z"/></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.instagram.com/twisted_fateee/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" class="fill" /></svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <form class="contact-form" action="https://formsubmit.co/bojorquejester@gmail.com" method="POST">
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_next" value="https://jbojorque.github.io/cv/#contact" />
+              <input type="hidden" name="_subject" value="New message from your CV site" />
+              <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+              <div class="field">
+                <input id="f-name" type="text" name="name" autocomplete="name" placeholder=" " required />
+                <label for="f-name">Your name</label>
+              </div>
+              <div class="field">
+                <input id="f-email" type="email" name="email" autocomplete="email" placeholder=" " required />
+                <label for="f-email">Your email</label>
+              </div>
+              <div class="field">
+                <input id="f-subject" type="text" name="subject" placeholder=" " required />
+                <label for="f-subject">Subject</label>
+              </div>
+              <div class="field">
+                <textarea id="f-message" name="message" rows="5" placeholder=" " required></textarea>
+                <label for="f-message">Message</label>
+              </div>
+              <button class="btn btn-primary btn-block magnetic" type="submit">
+                Send message
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z" /></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year">2026</span> Jester Bojorque. Built by hand, no frameworks.</p>
+        <p class="muted small">Psst… try the terminal up top. <kbd>/</kbd> focuses it.</p>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+
+    <script src="assets/js/background.js" defer></script>
+    <script src="assets/js/terminal.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
