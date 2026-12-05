@@ -1,6 +1,6 @@
 # Jester Bojorque · personal site
 
-Live: https://jbojorque.github.io/cv/
+Live: https://jbojorque.github.io/
 
 A hand-built, zero-dependency personal site that runs directly on GitHub Pages (no build step).
 
