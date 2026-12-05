@@ -198,6 +198,46 @@ async function copyEmail() {
 }
 $(".copy-email").addEventListener("click", copyEmail);
 
+/* ---------- Contact form: send without leaving the page ---------- */
+const form = $(".contact-form");
+const statusEl = $(".form-status");
+if (form && window.fetch) {
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const btn = form.querySelector('button[type="submit"]');
+    const label = btn.innerHTML;
+    btn.disabled = true;
+    btn.textContent = "Sending…";
+    statusEl.className = "form-status";
+    statusEl.textContent = "";
+    try {
+      const res = await fetch(form.action.replace("formsubmit.co/", "formsubmit.co/ajax/"), {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(form),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || String(data.success) === "false") throw new Error(data.message || "Send failed");
+      form.reset();
+      statusEl.classList.add("ok");
+      statusEl.textContent = "✓ Thanks! Your message was sent. I'll get back to you soon.";
+      toast("Message sent ✓");
+    } catch (err) {
+      statusEl.classList.add("err");
+      statusEl.textContent = "Sorry, that didn't go through. Please email me directly at bojorquejester@gmail.com.";
+    } finally {
+      btn.disabled = false;
+      btn.innerHTML = label;
+    }
+  });
+}
+
+// Fallback path (no JS fetch): FormSubmit redirects back with ?sent=1
+if (new URLSearchParams(location.search).has("sent")) {
+  toast("Message sent ✓ Thanks!");
+  history.replaceState(null, "", location.pathname + location.hash);
+}
+
 /* ---------- Footer year ---------- */
 $("#year").textContent = new Date().getFullYear();
 
